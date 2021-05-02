@@ -1,1 +1,1 @@
-![Diagram](https://i.imgur.com/HgE2JwI.jpeg)
+![Diagram](https://i.imgur.com/y6mW2aa.jpeg)
